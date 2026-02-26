@@ -1,0 +1,7 @@
+numpy
+pillow
+opencv-python
+tensorflow==2.15.0
+tensorflow-model-optimization
+flatbuffers
+#Run with pip install -r requirements.txt

@@ -1,0 +1,17 @@
+augmented/setA/*
+augmented/setB/*
+augmented/setC/*
+augmented/setReal/*
+augmented/setReal_debug/*
+videos/*
+export/*
+checkpoints/*
+
+!augmented/setA/.gitkeep
+!augmented/setB/.gitkeep
+!augmented/setC/.gitkeep
+!augmented/setReal/.gitkeep
+!augmented/setReal_debug/.gitkeep
+!videos/.gitkeep
+!export/.gitkeep
+!checkpoints/.gitkeep
