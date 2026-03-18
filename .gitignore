@@ -6,6 +6,7 @@ augmented/setReal_debug/*
 videos/*
 export/*
 checkpoints/*
+test_real_report.csv
 
 !augmented/setA/.gitkeep
 !augmented/setB/.gitkeep
